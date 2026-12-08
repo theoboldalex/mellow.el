@@ -1,6 +1,20 @@
 # mellow.el
 
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/EmacsIcon.svg/120px-EmacsIcon.svg.png" alt="Emacs logo" />
+</p>
+
 An Emacs port of [mellow.nvim](https://github.com/mellow-theme/mellow.nvim). It has two variants: `mellow` (dark) and `mellow-light`. Requires Emacs 29.1+.
+
+## Screenshots
+
+**mellow**
+
+![The mellow dark theme: Python code beside a diff](screenshots/mellow.png)
+
+**mellow-light**
+
+![The mellow-light theme: Python code beside a diff](screenshots/mellow-light.png)
 
 ## Install
 
